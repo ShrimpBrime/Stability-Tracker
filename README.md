@@ -230,6 +230,10 @@ SBST relies on or interoperates with third-party software and APIs, including:
 
 Each component remains subject to its own license and terms. See **`Legal/THIRD_PARTY_NOTICES.txt`** and the accompanying license texts for versions, attribution, and rights.
 
+## Related tools
+
+- [SB SSD Temps](https://github.com/ShrimpBrime/SB-SSD-Temps-Releases) — Free Windows utility for monitoring SSD and NVMe temperatures, thermal history, and live read/write activity.
+
 ## License and ownership
 
 **SB Stability Tracker is proprietary software; this repository or its release downloads should not be interpreted as an open-source license for SBST's application code or SDI logic.** Third-party open-source components retain their respective license rights.
