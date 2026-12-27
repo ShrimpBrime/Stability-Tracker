@@ -248,3 +248,7 @@ For complete terms, read the distributed **`EULA.txt`**, **`Legal/SBST_PROPRIETA
 ---
 
 **SBST isn't about chasing a better-looking number. It's about understanding your PC, isolating problems with evidence, and making informed changes for a smoother, more stable gaming experience.**
+
+## Support development
+
+If you find this tool useful, you can [make an optional donation via PayPal](https://paypal.me/ShrimpBrime) to support continued development across the ShrimpBrime app fleet.
