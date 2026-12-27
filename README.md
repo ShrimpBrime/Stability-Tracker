@@ -233,6 +233,7 @@ Each component remains subject to its own license and terms. See **`Legal/THIRD_
 ## Related tools
 
 - [SB SSD Temps](https://github.com/ShrimpBrime/SB-SSD-Temps-Releases) — Free Windows utility for monitoring SSD and NVMe temperatures, thermal history, and live read/write activity.
+- [R-Team OC](https://github.com/ShrimpBrime/R-Team-OC) — AMD Radeon tuning and live GPU telemetry on Windows.
 
 ## License and ownership
 
